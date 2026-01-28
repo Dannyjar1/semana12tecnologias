@@ -1,0 +1,2 @@
+# Sin dependencias externas
+# Solo usa librería estándar de Python (json, time, random, typing)
